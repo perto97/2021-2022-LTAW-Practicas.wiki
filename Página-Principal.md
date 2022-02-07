@@ -15,3 +15,20 @@
 Me llamo Alberto García Zafra, tengo 24 años y soy estudiante del grado Ingeniería en sistemas audiovisuales y multimedia en la Universidad Rey Juan Carlos.  
 Cursé el bachillerato de la rama de ciencias en el colegio Sagrados Corazones de Madrid.  
 Tengo una amplia experiencia en la compra-venta de artículos de coleccionismo tanto nuevos como de segunda mano, actualmente vendo mis productos en wallapop pero me gustaría lanzar en un futuro mi propia tienda online y física (además de trabajar como ingeniero jeje).
+
+## Equipo
+
+El equipo que voy a utilizar para realizar las prácticas de esta asignatura es un portátil Lenovo ideapad s340-15IWL y el editor Vscode
+
+Especificaciones Lenovo ideapad s340-15IWL:  
+
+* **Procesador** Intel Core i7-8565U (1,80/4,60 GHz Quad-Core)
+* **Memoria RAM** 8GB DDR4 (1X4GBDDR4 2400 + 4G DDR4 2400 ONBOARD)
+* **Almacenamiento** 1 TB SSD M.2 2280 NVMe TCL
+* **Unidad óptica** No 
+* **Display** 15,6" TN Full HD (1920x1080) 220 Nits
+* **Controlador gráfico** Intel Graphics 
+* Conectividad
+   * WiFi 1 x 1 802.11 a/c
+   * Bluetooth® 4.2
+* **Sistema operativo** Windows 10 Home 64 bits
