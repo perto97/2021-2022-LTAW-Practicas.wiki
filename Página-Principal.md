@@ -39,7 +39,7 @@ Adjunto varios enlaces de interés:
 
 * [Github del gran maestro Obijuan](https://github.com/Obijuan)
 * [Lenovo Ideapad s340-15IWL](https://www.lenovo.com/es/es/laptops/ideapad/s-series/Lenovo-IdeaPad-S340-15IWL/p/88IPS301215)
-* [Contedidos asignatura](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+* [Contedidos asignatura](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 
 ## Licencia
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
