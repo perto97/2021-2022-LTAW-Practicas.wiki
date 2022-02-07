@@ -32,3 +32,14 @@ Especificaciones Lenovo ideapad s340-15IWL:
    * WiFi 1 x 1 802.11 a/c
    * Bluetooth® 4.2
 * **Sistema operativo** Windows 10 Home 64 bits
+
+## Enlaces
+
+Adjunto varios enlaces de interés:
+
+* [Github del gran maestro Obijuan](https://github.com/Obijuan)
+* [Lenovo Ideapad s340-15IWL](https://www.lenovo.com/es/es/laptops/ideapad/s-series/Lenovo-IdeaPad-S340-15IWL/p/88IPS301215)
+* [Contedidos asignatura](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+
+## Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
