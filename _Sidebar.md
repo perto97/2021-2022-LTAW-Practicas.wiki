@@ -1,4 +1,4 @@
-Enlace a la [Página principal]()
+Enlace a la [Página principal](https://github.com/perto97/2021-2022-LTAW-Practicas/wiki/P%C3%A1gina-Principal)
 
 ## Prácticas
 
